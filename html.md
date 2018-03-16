@@ -2,7 +2,7 @@
 
 ## Basic
 
-‵‵‵
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -15,7 +15,7 @@
 </body>
 </html>
 
-‵‵‵
+```
 
 ## Form
 
